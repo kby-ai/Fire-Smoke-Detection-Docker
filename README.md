@@ -21,12 +21,12 @@ sudo docker run -v ./license.txt:/home/openvino/kby-ai-fire/license.txt -p 8081:
 
 ## Resources
 
-- **Online demo:** [web.kby-ai.com](https://web.kby-ai.com)
-- **Documentation:** [KBY-AI Help Center](https://docs.kby-ai.com)
-- **Docker Hub:** [kbyai/fire-smoke-detection](https://hub.docker.com/r/kbyai/fire-smoke-detection)
-- **Hugging Face:** [KBY-AI on Hugging Face](https://huggingface.co/kby-ai)
-- **All products:** [KBY-AI product catalog](https://github.com/kby-ai/Product)
-- **KYC demo:** [KYC Verification Demo for Android](https://github.com/kby-ai/KYC-Verification-Demo-Android)
+- 🆔 **ID Document Liveness Detection (Linux):** [Try Here](https://web.kby-ai.com)   <span><img src="https://github.com/kby-ai/.github/assets/125717930/bcf351c5-8b7a-496e-a8f9-c236eb8ad59e" alt="badge" width="36" height="20"></span>
+- 🤗 **Hugging Face:** [Visit Here](https://huggingface.co/kby-ai)  
+- 📚 **Products & Resources:** [Browse Here](https://github.com/kby-ai/Product)  
+- 🛟 **Help Center:** [Read Here](https://docs.kby-ai.com)  
+- 💼 **KYC Verification Demo (Android):** [Check It Out](https://github.com/kby-ai/KYC-Verification-Demo-Android)  
+- 🙋‍♀️ **Docker Hub:** [Explore Here](https://hub.docker.com/r/kbyai/fire-smoke-detection)  
 
 ## NIST FRTE Evaluation
 
@@ -36,7 +36,7 @@ KBY-AI's face recognition algorithm is ranked among the top performers in the NI
 
 ## Try the API
 
-## Online Demo
+### Online Demo
 
 Try the KBY-AI Fire and Smoke Detection SDK in the [online demo](https://huggingface.co/spaces/kby-ai/FireSmokeDetection).
  ![Fire and smoke detection example](https://github.com/user-attachments/assets/28f04d35-090b-4d34-864d-100b6a9374da)
@@ -58,10 +58,10 @@ https://github.com/kby-ai/Fire-Smoke-Detection-Docker/blob/e2f68c88839d0c21a77d8
 
 To request a license, send us the machine code returned by the `getMachineCode` function:
 
-- **Email:** [contact@kby-ai.com](mailto:contact@kby-ai.com)
-- **Telegram:** [@kbyaisupport](https://t.me/kbyaisupport)
-- **WhatsApp:** [+1 (334) 840-2323](https://wa.me/+13348402323)
-- **Discord:** [KBY-AI Community](https://discord.gg/dRQgmnEDR)
+🧙 **Email:** [contact@kby-ai.com](mailto:contact@kby-ai.com)</br>
+🧙 **Telegram:** [@kbyaisupport](https://t.me/kbyaisupport)</br>
+🧙 **WhatsApp:** [+1 (334) 840-2323](https://wa.me/+13348402323)</br>
+🧙 **Discord:** [KBY-AI Community](https://discord.gg/dRQgmnEDR)</br>
 
 ## How to Run
 
